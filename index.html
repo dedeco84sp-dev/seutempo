@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeuTempo.pt | A Plataforma de Produtividade do Futuro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Paleta de Cores e Fontes */
+        :root {
+            --bg-primary: #192841; /* Azul Marinho Escuro */
+            --accent-gold: #FBBF24; /* Dourado */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: white;
+            min-height: 100vh;
+            /* Efeito de Gradiente para profundidade */
+            background-color: var(--bg-primary);
+            background-image: radial-gradient(at 0% 0%, #20355a 0%, transparent 50%), radial-gradient(at 100% 100%, #101d33 0%, transparent 50%);
+            background-repeat: no-repeat;
+        }
+        .card-shadow-hover {
+            transition: all 0.3s ease;
+        }
+        .card-shadow-hover:hover {
+            box-shadow: 0 10px 25px rgba(251, 191, 36, 0.15), 0 4px 6px rgba(251, 191, 36, 0.10);
+            transform: translateY(-2px);
+            background-color: rgba(41, 58, 87, 0.8); /* Ligeiramente mais claro no hover */
+        }
+        /* Estilos para o Mockup */
+        .phone-mockup-frame {
+            border-radius: 3.5rem; 
+            padding: 0.75rem; 
+            background-color: rgba(15, 23, 42, 0.9);
+            border: 4px solid rgba(71, 85, 105, 0.7);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+            transition: all 0.5s ease;
+        }
+        .phone-mockup-frame:hover {
+            transform: scale(1.02);
+            border-color: rgba(251, 191, 36, 0.5);
+        }
+        .inner-screen {
+            overflow: hidden;
+            border-radius: 2.8rem;
+            border-top: 8px solid #0f172a;
+            border-bottom: 8px solid #0f172a;
+        }
+    </style>
+</head>
+<body class="bg-[#192841] text-white">
+
+    <section class="py-16 md:py-24 px-4 text-center border-b border-slate-700/50">
+        <div class="max-w-xl mx-auto">
+            <!-- LOGO ROBUSTO COM EMOJI/UNICODE -->
+            <div class="flex items-center justify-center space-x-2 mb-6">
+                <span class="text-5xl md:text-6xl text-yellow-400">⏱️</span>
+                <div class="text-4xl md:text-5xl font-extrabold tracking-tight">
+                    <span>SeuTempo</span><span class="text-yellow-400">.pt</span>
+                </div>
+            </div>
+            <!-- FIM DO LOGO -->
+
+            <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-4">
+                Gerenciamento de Tempo Focado em <span class="text-yellow-400">Resultados</span>.
+            </h1>
+            <p class="text-xl text-slate-400 mb-8">
+                Transforme seu tempo de foco em Lucro Líquido e Moedas Tempo resgatáveis.
+            </p>
+            
+            <!-- CTA PARA WHATSAPP (CORRIGIDO) -->
+            <a 
+                href="https://wa.me/351933650811" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-block bg-yellow-400 hover:bg-yellow-300 text-slate-900 font-extrabold text-lg h-14 rounded-xl px-8 py-3 shadow-2xl shadow-yellow-400/40 transition transform hover:scale-[1.02] active:scale-[.99]">
+                Versão Beta - 30 Dias Grátis
+            </a>
+            <p class="text-xs text-slate-500 mt-4">Alcance o auge da sua produtividade.</p>
+        </div>
+    </section>
+    
+    <!-- MOCKUP DO APP -->
+    <section class="py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-extrabold text-slate-200 mb-10">Interface Premium. Experiência de Alto Nível.</h2>
+            
+            <div class="inline-block phone-mockup-frame">
+                <div class="w-full max-w-[360px] mx-auto h-[720px] inner-screen">
+                    <!-- MINI-DASHBOARD SIMULADO EM HTML/TAILWIND -->
+                    <div class="h-full bg-[#192841] text-white p-4 flex flex-col justify-between relative">
+                        <!-- SIMULANDO HEADER -->
+                        <div class="h-14 flex items-center justify-between text-sm text-slate-400">
+                            <div class="flex items-center space-x-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                <span class="text-yellow-400 font-semibold">Condução Ativa</span>
+                            </div>
+                            <span class="text-xs">9:41 AM</span>
+                        </div>
+                        
+                        <!-- CRONÔMETRO CENTRAL -->
+                        <div class="flex flex-col items-center justify-center my-10 flex-grow">
+                            <div class="text-slate-400 text-lg mb-2">TEMPO FOCO</div>
+                            <div class="text-7xl font-extrabold text-yellow-400 tracking-tight">00:45:30</div>
+                        </div>
+
+                        <!-- KPIS -->
+                        <div class="grid grid-cols-2 gap-3 mb-12">
+                            <!-- Lucro Líquido -->
+                            <div class="p-3 rounded-xl border border-green-700 bg-green-900/30">
+                                <div class="text-xs uppercase font-semibold text-green-300">Lucro Líquido</div>
+                                <div class="text-2xl font-extrabold text-green-400 mt-1">+€125,75</div>
+                            </div>
+                            <!-- Alertas -->
+                            <div class="p-3 rounded-xl border border-red-700 bg-red-900/30">
+                                <div class="text-xs uppercase font-semibold text-red-300">Alertas (10h)</div>
+                                <div class="text-2xl font-extrabold text-red-400 mt-1">1 Pendente</div>
+                            </div>
+                        </div>
+                        
+                        <!-- SIMULANDO BOTTOM NAV -->
+                        <div class="h-16 bg-slate-900/70 backdrop-blur -mx-4 px-4 flex justify-around items-center border-t border-slate-700">
+                            <div class="text-yellow-400 flex flex-col items-center text-[10px] font-semibold">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                                Dashboard
+                            </div>
+                            <div class="text-slate-400 flex flex-col items-center text-[10px]">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                                Finanças
+                            </div>
+                            <div class="text-slate-400 flex flex-col items-center text-[10px]">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 15c.7-1.2 1-2.5.7-3.9-.6-3-3.6-5.8-9.3-5.8s-8.2 2.9-8.8 5.8c-.3 1.4 0 2.8.7 3.9m0 0h1.8c.6 0 1.2.4 1.4.9l.2.5c.2.4.6.7 1.1.7h6c.5 0 .9-.3 1.1-.7l.2-.5c.2-.5.8-.9 1.4-.9h1.8m0 0v-4c0-.5-.5-1-1-1H4c-.5 0-1 .5-1 1v4"></path></svg>
+                                Relatórios
+                            </div>
+                            <div class="text-slate-400 flex flex-col items-center text-[10px]">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path><path d="M12 14v4"></path><path d="M8 12h8"></path></svg>
+                                Benefícios
+                            </div>
+                            <div class="text-slate-400 flex flex-col items-center text-[10px]">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5h12v13a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"></path><polyline points="15 8 9 14 9 10"></polyline></svg>
+                                Ajuda
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FIM DO MINI-DASHBOARD -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="py-16 px-4 border-t border-slate-700/50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-extrabold text-slate-200 text-center mb-12">Recursos Chave</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1: Cronômetro Premium -->
+                <div class="card-shadow-hover bg-slate-800/70 border border-slate-700 rounded-2xl p-6 shadow-lg">
+                    <div class="text-yellow-400 mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 0 9 9 9 9 0 0 0 9-9h-2a7 7 0 0 0-7 7 7 7 0 0 0-7-7H3z"></path><path d="M12 3a9 9 0 0 0-9 9h2c0-3.8 3.2-7 7-7s7 3.2 7 7h2a9 9 0 0 0-9-9z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold mb-2">Condução de Foco</h3>
+                    <p class="text-slate-400 text-base">Mantenha-se no fluxo com nosso cronômetro baseado em resultados. Ganhe tempo produtivo e evite distrações.</p>
+                </div>
+
+                <!-- Card 2: Lucro e KPIs -->
+                <div class="card-shadow-hover bg-slate-800/70 border border-slate-700 rounded-2xl p-6 shadow-lg">
+                    <div class="text-green-500 mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold mb-2">Medição de Lucratividade</h3>
+                    <p class="text-slate-400 text-base">Associe cada bloco de tempo a um valor financeiro e visualize seu Lucro Líquido em tempo real.</p>
+                </div>
+
+                <!-- Card 3: Moedas Tempo -->
+                <div class="card-shadow-hover bg-slate-800/70 border border-slate-700 rounded-2xl p-6 shadow-lg">
+                    <div class="text-yellow-400 mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold mb-2">Sistema de Recompensas (MT)</h3>
+                    <p class="text-slate-400 text-base">Ganhe 'Moedas Tempo' por foco sustentado e troque por benefícios reais, como folgas e cursos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center text-slate-500 text-xs py-8 px-4 border-t border-slate-700/50">
+        <div class="max-w-4xl mx-auto">
+            <p class="mb-2">SeuTempo.pt © 2025. Todos os direitos reservados.</p>
+            <div class="space-x-4">
+                <a href="#" class="hover:text-yellow-400 transition">Termos de Serviço</a>
+                <a href="#" class="hover:text-yellow-400 transition">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+    
+
+</body>
+</html>
